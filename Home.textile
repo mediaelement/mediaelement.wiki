@@ -1,1 +1,36 @@
-Welcome to the mediaelement wiki!
+Media Element methods, events, and properties
+
+*Media Properties*
+|_. HTML5 |_. MediaElement|
+|paused (get)|paused (get)|
+|ended (get)|ended (get)|
+|seeking (get)|seeking (get)|
+|duration (get)|duration (get)|
+|playbackRate|n/a|
+|defaultPlaybackRate|n/a|
+|seekable|n/a|
+|played|n/a|
+|muted (get/set)|muted(get), setMuted()|
+|volume (get/set)|volume(get), setVolume()|
+|currentTime (get/set)|currentTime (get), setCurrenTime()|
+|src(get/set)|src(get), setSrc()|
+
+*Media Properties*
+|_. HTML5 |_. MediaElement|
+|play()|play()|
+|pause()|pause()|
+|load()|load()|
+|stop()|stop()|
+
+*Media Events*
+|_. HTML5 |_. MediaElement|
+|loadeddata|loadeddata|
+|progress|progress|
+|timeupdate|timeupdate|
+|seeked|seeked|
+|play|play|
+|playing|playing|
+|paused|paused|
+|loadedmetadata|loadedmetadata|
+|ended|ended|
+|volumechange|volumechange|
