@@ -1,6 +1,4 @@
-h2. Media Element methods, events, and properties
-
-h3. Media Properties
+h2. Media Properties
 
 |_. HTML5 |_. MediaElement|
 |paused (get)|paused (get)|
@@ -16,7 +14,7 @@ h3. Media Properties
 |currentTime (get/set)|currentTime (get), setCurrenTime()|
 |src(get/set)|src(get), setSrc()|
 
-h3. Media Methods
+h2. Media Methods
 
 |_. HTML5 |_. MediaElement|
 |play()|play()|
@@ -24,7 +22,7 @@ h3. Media Methods
 |load()|load()|
 |stop()|stop()|
 
-h3. Media Events
+h2. Media Events
 
 |_. HTML5 |_. MediaElement|
 |loadeddata|loadeddata|
