@@ -1,3 +1,5 @@
+h1. Media Element methods, events, and properties
+
 h2. Media Properties
 
 |_. HTML5 |_. MediaElement|
