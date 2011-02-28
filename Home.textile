@@ -27,7 +27,7 @@ h3. Media Methods
 h3. Media Events
 
 |_. HTML5 |_. MediaElement|
-|loadeddata|loadeddata|
+|loadeddata|[[loadeddata]]|
 |progress|progress|
 |timeupdate|timeupdate|
 |seeked|seeked|
