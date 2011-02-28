@@ -6,9 +6,8 @@ $(document).ready(function () {
 	vidPlayer = new MediaElementPlayer('#videoPlayer');
 });
 
-function ChangeVideo(vid) {
+function ChangeVideo() {
 	vidPlayer.setSrc('images/otherVideo.mp4');
-	vidPlayer.load(); // load it
-	return false;
+	vidPlayer.load(); // load it - this is needed!!
 }
 </code></pre>
