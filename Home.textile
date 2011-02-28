@@ -13,7 +13,7 @@ h3. Media Properties
 |played|n/a|
 |muted (get/set)|muted(get), setMuted()|
 |volume (get/set)|volume(get), setVolume()|
-|currentTime (get/set)|currentTime (get), setCurrenTime()|
+|currentTime (get/set)|currentTime (get), setCurrentTime()|
 |src(get/set)|src(get), [[setSrc()]]|
 
 h3. Media Methods
