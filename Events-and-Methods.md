@@ -25,6 +25,7 @@
 * progress
 * timeupdate
 * seeked
+* [[canplay]]
 * play
 * playing
 * paused
