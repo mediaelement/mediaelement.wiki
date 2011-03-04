@@ -5,10 +5,10 @@
 * ended (get)
 * seeking (get)
 * duration (get)
-* playbackRate n/a
-* defaultPlaybackRate n/a
-* seekable n/a
-* played n/a
+* playbackRate (HTML5 spec n/a to MediaElement)
+* defaultPlaybackRate (HTML5 spec n/a to MediaElement)
+* seekable (HTML5 spec n/a to MediaElement)
+* played (HTML5 spec n/a to MediaElement)
 * muted(get), setMuted()
 * volume(get), setVolume()
 * currentTime (get), setCurrentTime()
