@@ -4,3 +4,5 @@ Set up the media object properly so that you can access the events and methods, 
 ## [[Events and Methods]]
 List of the Media Element methods, events, and properties, with examples of implementing each.
 
+## [[Examples]]
+Some examples of using MediaElementJs (more to be added soon)
