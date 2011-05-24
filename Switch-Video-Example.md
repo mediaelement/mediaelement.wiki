@@ -1,7 +1,6 @@
-&lt;!DOCTYPE html>
-
-&lt;html>
 <code><pre>
+<!DOCTYPE html>
+<html>
 	<head>
 		<script src="js/jQuery/jquery-1.5.1.min.js" type="text/javascript"></script>
 		<script src="js/mediaelement_2.1.1/mediaelement-and-player.min.js" type="text/javascript"></script>
@@ -42,6 +41,5 @@
 		<a href="#" onclick="return ChangeVideo(1)">video 1</a><br />
 		<a href="#" onclick="return ChangeVideo(2)">video 2</a>
 	</body>
-
+</html>
 </pre></code>
-&lt;/html>
