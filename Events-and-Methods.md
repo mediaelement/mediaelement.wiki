@@ -28,7 +28,7 @@
 * [[canplay]]
 * play
 * playing
-* paused
+* pause
 * loadedmetadata
 * ended
 * volumechange
