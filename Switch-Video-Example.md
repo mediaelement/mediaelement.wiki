@@ -1,18 +1,16 @@
-<code><pre>
-<!DOCTYPE html>
-<html>
+	<!DOCTYPE html>
+	<html>
 	<head>
-		<script src="js/jQuery/jquery-1.5.1.min.js" type="text/javascript"></script>
-		<script src="js/mediaelement_2.1.1/mediaelement-and-player.min.js" type="text/javascript"></script>
-		<link href="js/mediaelement_2.1.1/mediaelementplayer.css"  rel="stylesheet" />
+		<script src="jquerymin.js" type="text/javascript"></script>
+		<script src="mediaelement-and-player.min.js" type="text/javascript"></script>
+		<link href="mediaelementplayer.css"  rel="stylesheet" />
 
 		<script type="text/javascript">		
 			// global for movie player
-			var videoPlayer;
+			var player;
 
 			$(document).ready(function () {
-				var mePlayer = $('#videoPlayer').mediaelementplayer();
-				var videoPlayer = mePlayer[0];
+				player = new MediaElementPlayer('#videoPlayer');
 			});
 
 			function ChangeVideo(vid) {
@@ -25,12 +23,10 @@
 						newSrc = 'images/video2.mp4';
 						break;
 				}
-				if (videoPlayer.player) {
-					// player exists (is Flash), so set our variable to the player.media
-					videoPlayer = VidPlayer.player.media;
-				}
-				videoPlayer.setSrc(newSrc);
-				videoPlayer.play();
+				
+				player.setSrc(newSrc);
+				player.load();
+				player.play();
 				return false;
 			}
 		 
@@ -41,5 +37,4 @@
 		<a href="#" onclick="return ChangeVideo(1)">video 1</a><br />
 		<a href="#" onclick="return ChangeVideo(2)">video 2</a>
 	</body>
-</html>
-</pre></code>
+	</html>
