@@ -4,7 +4,7 @@ Create the player:
 <pre><code>var mediaelementplayer = $('#playerId').mediaelementplayer({success: function(mediaElement, domElement) {
         // now that the player is ready you can call methods on it
        mediaElement.setCurrentTime(50);
-});
+}});
 </code></pre>
 
 Now you can use the [[events and methods]] of videoPlayer object as you'd expect, cross-browser.
