@@ -6,3 +6,6 @@ List of the Media Element methods, events, and properties, with examples of impl
 
 ## [[Examples]]
 Some examples of using MediaElementJs (more to be added soon)
+
+## [[Third Party Plugins]]
+List of third party plugins repositories.
