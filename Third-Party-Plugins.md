@@ -1,0 +1,2 @@
+* [hark/mediaelement-plugins](https://github.com/hark/mediaelement-plugins) : fontawesome, logo, track_title
+* [constructions-incongrues/net.constructions-incongrues.mejs](https://github.com/constructions-incongrues/net.constructions-incongrues.mejs) : smartplaylist, autochange
