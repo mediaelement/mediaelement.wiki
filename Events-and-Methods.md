@@ -19,6 +19,7 @@
 * pause()
 * load()
 * stop()
+* remove()
 
 ### Media Events
 * [[loadeddata]]
