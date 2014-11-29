@@ -9,6 +9,8 @@ _Note that RTMP can only be supported through Flash._
 
 _Note: don't forget to specify "flashStreamer" in the javascript constructor call_
 
+In the last version, it seems that "flashStreamer" is not required anymore.
+
 **Status**: mostly working (see Flash plugin later on)
 
 Examples:
@@ -38,7 +40,7 @@ Depending on the server software, you may need to prefix the file name with its 
 
 _HTTP Live Streaming is Apple's streaming protocol used for its devices (iPad, iPhone)
 
-**Status**: ?
+**Status**: does seem to work on Flash, doesn't seem to work on iPad
 
 Examples:
 * live: ...
