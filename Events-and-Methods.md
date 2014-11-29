@@ -33,3 +33,6 @@
 * loadedmetadata
 * ended
 * volumechange
+
+
+_Note: the player only starts if it's visible, so the "ready" event won't be called as long as the player is hidden._
