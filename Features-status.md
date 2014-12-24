@@ -34,11 +34,12 @@ player = new MediaElementPlayer('VIDEO', {flashStreamer:"rtmp://server-ip/appnam
 player = new MediaElementPlayer('VIDEO', {});
 ```
 
-Depending on the server software, you may need to prefix the file name with its type, like "mp4:myvideo.m4".
+Depending on the server software, you may need to prefix the file name with its type, like "mp4:myvideo.mp4".
+
 
 ## HLS
 
-_HTTP Live Streaming is Apple's streaming protocol used for its devices (iPad, iPhone)
+HTTP Live Streaming is Apple's streaming protocol used for its devices (iPad, iPhone)
 
 **Status**: does seem to work on Flash, doesn't seem to work on iPad
 
@@ -46,9 +47,11 @@ Examples:
 * live: ...
 * vod: ...
 
+Note: html5 browsers (beside iPad) usually don't support HLS.
+
 ## HDS
 
-_HTTP Dynamic Streaming is a Adobe's http-based streaming protocol used for Flash
+HTTP Dynamic Streaming is a Adobe's http-based streaming protocol used for Flash
 
 **Status**: ?
 
@@ -61,6 +64,6 @@ Examples:
 
 The Flash plugin allows mejs to play Flash-only protocols (rtmp)
 
-**Status**: mostly working
+**Status**: mostly working (fullscreen is broken)
 
 Some callbacks don't work (on pause, ...)
