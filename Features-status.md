@@ -36,18 +36,23 @@ player = new MediaElementPlayer('VIDEO', {});
 
 Depending on the server software, you may need to prefix the file name with its type, like "mp4:myvideo.mp4".
 
+## RTSP
+
+**Status**: not supported?
 
 ## HLS
 
 HTTP Live Streaming is Apple's streaming protocol used for its devices (iPad, iPhone)
 
-**Status**: does seem to work on Flash, doesn't seem to work on iPad
+**Status**: does seem to work on Flash
 
 Examples:
 * live: ...
 * vod: ...
 
-Note: html5 browsers (beside iPad) usually don't support HLS.
+Notes: 
+- html5 browsers (beside iPad) usually don't support HLS.
+- android 2.x doesn't support HLS at all, android 4.x < 4.3 works but > 4.3 doesn't
 
 ## HDS
 
