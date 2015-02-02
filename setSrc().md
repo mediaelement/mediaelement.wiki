@@ -14,7 +14,7 @@ function ChangeVideo() {
 
 With multiple sources
 <pre><code>
-<script>
+
 new MediaElement("#player", {success: function(player) {
     $("a.thumb").click(function() {
         player.setSrc( [
@@ -26,6 +26,6 @@ new MediaElement("#player", {success: function(player) {
         return false;
     });
 }});
-</script>
+
 </code></pre>
 (from https://github.com/johndyer/mediaelement/issues/59)
