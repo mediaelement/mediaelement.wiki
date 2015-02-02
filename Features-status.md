@@ -44,11 +44,16 @@ Depending on the server software, you may need to prefix the file name with its 
 
 HTTP Live Streaming is Apple's streaming protocol used for its devices (iPad, iPhone)
 
-**Status**: does seem to work on Flash
+**Status**: seems to work on Flash
 
 Examples:
 * live: ...
-* vod: ...
+* vod:
+```html
+<video>
+        <source src="http://server-ip/appname/myvideo/playlist.m3u8" type="video/x-mpegurl" />
+</video>
+```
 
 Notes: 
 - html5 browsers (beside iPad) usually don't support HLS.
