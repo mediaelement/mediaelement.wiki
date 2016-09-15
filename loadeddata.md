@@ -2,18 +2,20 @@ loadeddata: The browser has loaded enough video data to begin playback at the cu
 
 MediaElement method:
 
-<pre><code>MediaElement('videoPlayer', {success: function(me) {
+```javascript
+MediaElement('videoPlayer', {success: function(me) {
 	me.addEventListener('loadeddata', function() {
 		alert('video loaded')
 	}, false);
 }});
-</code></pre>
+```
 
 MediaElementPlayer method:
 
-<pre><code>vidPlayer = new MediaElementPlayer('#videoPlayer', { success: function (me) {
+```javascript
+vidPlayer = new MediaElementPlayer('#videoPlayer', { success: function (me) {
 	me.addEventListener('loadeddata', function () {
 		alert('loadeddata');
 	})
 }});
-</code></pre>
+```
