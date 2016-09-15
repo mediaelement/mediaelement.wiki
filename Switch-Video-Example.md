@@ -1,3 +1,4 @@
+```html
 	<!DOCTYPE html>
 	<html>
 	<head>
@@ -38,6 +39,6 @@
 		<a href="#" onclick="return ChangeVideo(2)">video 2</a>
 	</body>
 	</html>
-
+```
 
 If you want to start without any video sources pre-set, you still have to specify "type" (see https://github.com/johndyer/mediaelement/issues/295).
