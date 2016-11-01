@@ -1,11 +1,14 @@
-## [[Media Object]]
-Set up the media object properly so that you can access the events and methods, whether it is in HTML5 or Flash mode.
+## [[Installation and Usage]]
 
-## [[Events and Methods]]
-List of the Media Element methods, events, and properties, with examples of implementing each.
+The full documentation on how to install MediaElement.js is available at [Installation](https://github.com/johndyer/mediaelement/installation.md).
+A brief guide on how to create and use instances of MediaElement available at [Usage](https://github.com/johndyer/mediaelement/usage.md).
 
-## [[Examples]]
-Some examples of using MediaElementJs (more to be added soon)
 
-## [[Third Party Plugins]]
-List of third party plugins repositories.
+## [[API and Configuration]]
+
+MediaElement.js has many options that you can take advantage from. Visit [API and Configuration](https://github.com/johndyer/mediaelement/api.md) for more details.
+
+
+## [[Guidelines for Contributors]]
+
+If you want to contribute to improve this package, please read [Guidelines](https://github.com/johndyer/mediaelement/guidelines.md).
