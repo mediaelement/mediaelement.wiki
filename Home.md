@@ -1,14 +1,14 @@
 ## [[Installation and Usage]]
 
 The full documentation on how to install MediaElement.js is available at [Installation](https://github.com/johndyer/mediaelement/installation.md).
-A brief guide on how to create and use instances of MediaElement available at [Usage](https://github.com/johndyer/mediaelement/usage.md).
+A brief guide on how to create and use instances of MediaElement available at [Usage](https://github.com/johndyer/mediaelement/blob/master/usage.md).
 
 
 ## [[API and Configuration]]
 
-MediaElement.js has many options that you can take advantage from. Visit [API and Configuration](https://github.com/johndyer/mediaelement/api.md) for more details.
+MediaElement.js has many options that you can take advantage from. Visit [API and Configuration](https://github.com/johndyer/mediaelement/blob/master/api.md) for more details.
 
 
 ## [[Guidelines for Contributors]]
 
-If you want to contribute to improve this package, please read [Guidelines](https://github.com/johndyer/mediaelement/guidelines.md).
+If you want to contribute to improve this package, please read [Guidelines](https://github.com/johndyer/mediaelement/blob/master/guidelines.md).
