@@ -4,7 +4,7 @@ Example to change the src of a video:
 // global for movie player
 var vidPlayer;
 $(document).ready(function () {
-	vidPlayer = new MediaElementPlayer('#videoPlayer');
+	vidPlayer = new MediaElementPlayer('videoPlayer');
 });
 
 function ChangeVideo() {
@@ -15,7 +15,7 @@ function ChangeVideo() {
 With multiple sources
 
 ```javascript
-new MediaElement("#player", {success: function(player) {
+new MediaElement("player", {success: function(player) {
     $("a.thumb").click(function() {
         player.setSrc( [
             {src: this.href + '.mp4', type: 'video/mp4'},
