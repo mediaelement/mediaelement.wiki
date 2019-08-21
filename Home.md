@@ -1,3 +1,24 @@
+## [[Features / Limitations]]
+
+qra Dada <notifications@github.com>
+21 Aug 2019, 23:07 (55 minutes ago)
+to mediaelement/mediaelement, Subscribed
+
+Wanted to ask a few questions about feature support:
+* what browsers are supported?
+* is there in-built tracking?
+* what audio types are supported?
+* is native mobile supported?
+* are there thumbnail previews?
+* mirroring/ over-the-air support?
+* VR?
+* PiP
+* Logging?
+* what's the bundle/library size?
+* what's the build system?
+* is it extendable?
+
+
 ## [[Installation and Usage]]
 
 The full documentation on how to install MediaElement.js is available at [Installation](https://github.com/johndyer/mediaelement/tree/master/docs/installation.md).
