@@ -15,7 +15,11 @@ https://github.com/jronallo/mep-feature-time-rail-thumbnails
 
 * mirroring/ over-the-air support?
 * VR?
-* PiP
+* PiP ? YES
+
+but plugin is old, might need some update for current version:
+https://github.com/mediaelement/mediaelement-plugins/pull/131#pullrequestreview-278443783
+
 * Logging?
 * what's the bundle/library size?
 * what's the build system?
