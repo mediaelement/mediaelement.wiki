@@ -1,23 +1,29 @@
 ## [[Features / Limitations]]
 
 qra Dada <notifications@github.com>
-21 Aug 2019, 23:07 (55 minutes ago)
-to mediaelement/mediaelement, Subscribed
+21 Aug 2019, 23:07 to mediaelement/mediaelement, Subscribed
 
 Wanted to ask a few questions about feature support:
 * what browsers are supported?
 * is there in-built tracking?
 * what audio types are supported?
-* is native mobile supported?
-* are there thumbnail previews?
+* is native mobile supported? YES
+* are there thumbnail previews? YES
+
+but plugin is old, might need some update for current version:
+https://github.com/jronallo/mep-feature-time-rail-thumbnails
+
 * mirroring/ over-the-air support?
 * VR?
 * PiP
 * Logging?
 * what's the bundle/library size?
 * what's the build system?
-* is it extendable?
+Grunt
 
+* is it extendable? YES
+Plugins are available at
+http://github.com/mediaelement/mediaelement-plugins
 
 ## [[Installation and Usage]]
 
