@@ -4,7 +4,17 @@ qra Dada - 21 Aug 2019, 23:07 to mediaelement/mediaelement, Subscribed
 
 Wanted to ask a few questions about feature support:
 * what browsers are supported?
-* is there in-built tracking?
+Not 100% percent sure about this today.
+
+Someone might implement a plugin such as "COMPATIBILITY and feedback plugin"
+ - ask the user, at first run of the player, if he wants to send feedback about gold,silver,bronze,no COMPATIBILITY (inspiration from the "Crossover Compatibility Database" (from CodeWeavers, the Company supporting the Wine project).
+ - put the information in the appropriate database (redis ?)
+ - format the output in a usefull table (inspired from rockbox builds and compatibility targets webpage)
+
+Berryamin: I've put a note in "Issues" for ME-plugins: <br>
+https://github.com/mediaelement/mediaelement-plugins/issues/160
+
+- is there in-built tracking?
 * what audio types are supported?
 [HTML5 media format support, Mozilla](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 
