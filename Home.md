@@ -1,4 +1,6 @@
 ## [[Features / Limitations]]
+(this page has been referenced in "General feature inquiry" <br>
+https://github.com/mediaelement/mediaelement/issues/2681 <br>
 
 qra Dada - 21 Aug 2019, 23:07 to mediaelement/mediaelement, Subscribed
 
