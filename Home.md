@@ -44,7 +44,7 @@ http://github.com/mediaelement/mediaelement-plugins
 
 ## [[Installation and Usage]]
 
-The full documentation on how to install MediaElement.js is available at [Installation](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip).
+The full documentation on how to install MediaElement.js is available at [Installation](https://github.com/johndyer/mediaelement/tree/master/docs/installation.md).
 A brief guide on how to create and use instances of MediaElement available at [Usage](https://github.com/johndyer/mediaelement/tree/master/docs/usage.md).
 
 
